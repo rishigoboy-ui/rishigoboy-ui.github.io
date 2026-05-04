@@ -1,0 +1,13 @@
+# Local files
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
